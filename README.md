@@ -9,8 +9,8 @@ Florant identifies an indoor plant from a photo and gives personalised care advi
 3. **Generate (RAG):** Gemini writes personalised advice using **only** the retrieved facts, and lists the sources.
    If the AI call fails (for example the quota is used up), Florant shows the plain care sheet instead (our baseline).
 
-> Status: **checkpoint version** (16 Nov 2026). It works end to end, with 10 species in the database.
-> See [PLAN.md](PLAN.md) for what comes next.
+> Status: **v1.0** (code freeze, 13 Dec 2026). Works end to end with 10 species in the care database,
+> automatic backup Gemini models, 21 tests and an evaluation of the AI feature.
 
 ## Setup (clean machine)
 
@@ -37,6 +37,21 @@ python -m pytest
 
 The tests replace the external APIs with fakes, so they need no API key.
 
+## Evaluation of the AI feature
+
+```bash
+python check_gemini.py      # 1. check that the key and model work
+python -m eval.run_eval     # 2. run the evaluation (about 30 Gemini requests, 3–5 min)
+```
+
+The evaluation compares **RAG + LLM advice** with the **baseline care sheet** (no LLM) on
+10 fixed user situations (`eval/situations.json`). Each answer is scored 1–5 for accuracy,
+relevance and usefulness, and checked for invented facts. Results: [eval/RESULTS.md](eval/RESULTS.md).
+Details: [eval/README.md](eval/README.md).
+
+## Project documents
+[PLAN.md](PLAN.md) · [AGENTS.md](AGENTS.md) · [DECISIONS.md](DECISIONS.md) · [REFLECTION.md](REFLECTION.md) · [agent-logs/](agent-logs/)
+
 ## Project structure
 
 ```
@@ -48,7 +63,7 @@ app/
   templates/, static/   the web page
 data/care_db.json  care knowledge base (10 species now, about 30 planned)
 tests/             pytest tests
-eval/              evaluation (in progress, see eval/README.md)
+eval/              evaluation script, test cases and results
 agent-logs/        key sessions with the coding agent
 ```
 

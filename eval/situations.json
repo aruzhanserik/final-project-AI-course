@@ -1,0 +1,15 @@
+{
+  "_about": "Fixed test set for the care-advice evaluation: one realistic user situation per species. Each situation has a detail that the advice should react to.",
+  "cases": [
+    {"species": "Monstera deliciosa", "situation": "It stands right next to a south-facing window and gets strong afternoon sun. I water it every 3 days."},
+    {"species": "Epipremnum aureum", "situation": "My room is quite dark, the window faces north. I have a cat that likes to chew leaves."},
+    {"species": "Dracaena trifasciata", "situation": "My window faces east, so it gets morning sun. I water it twice a week."},
+    {"species": "Zamioculcas zamiifolia", "situation": "I travel a lot and am often away for two weeks. My office has no window, only lamps."},
+    {"species": "Spathiphyllum wallisii", "situation": "The plant droops a lot and the leaf tips are brown. It has never flowered. The air in my flat is dry because of central heating."},
+    {"species": "Chlorophytum comosum", "situation": "The leaf tips turn brown. I use tap water. It sits on a bright windowsill but not in direct sun."},
+    {"species": "Ficus lyrata", "situation": "I just moved it to another room and it started dropping leaves. The new place is near the balcony door."},
+    {"species": "Aloe vera", "situation": "It grows thin and pale and leans to one side. It is in the middle of the room, far from the window."},
+    {"species": "Ficus elastica", "situation": "The lower leaves turn yellow and fall. I water it a little every day. The leaves are dusty."},
+    {"species": "Philodendron hederaceum", "situation": "New leaves are very small and the stems are long and bare. It hangs in a corner far from the window."}
+  ]
+}

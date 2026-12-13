@@ -34,6 +34,18 @@ The entries are summaries of general guidance. They are not yet checked line by 
 MU Extension / RHS pages, and the sources list the guide names, not exact URLs. The agent was told
 not to invent URLs. Verifying and adding the URLs is on the plan for week 2.
 
+## 2026-12-13: Evaluation before code freeze
+
+**D8. The main evaluation is the care-advice comparison, not identification.**
+Reason: the test photos were not collected in time. The care-advice evaluation needs no photos:
+10 fixed user situations, RAG + LLM vs the baseline care sheet, scored 1–5 on accuracy, relevance and
+usefulness. The identification part of `eval/run_eval.py` is ready and runs as soon as `eval/labels.csv` has photos.
+
+**D9. Gemini as the judge, plus a human check.**
+Reason: scoring 20 answers by hand with two raters was not possible alone. An LLM judge with a fixed rubric
+and the database facts as ground truth is repeatable. Risk: a Gemini judge may prefer Gemini-style answers,
+so a human reads a sample and records agreement in `eval/RESULTS.md`.
+
 ## Agent mistakes / corrections
 - *(Add entries here as they happen: what the agent did wrong, how we noticed, what we changed.)*
 - 2026-11-16: the agent's first plan assumed a group of 2 and committing straight to GitHub. The

@@ -22,6 +22,11 @@ photo ──► identify (PlantNet → fallback Gemini vision) ──► species
 
 ## Milestones
 
+### Status at code freeze (13 Dec)
+- Done: end-to-end app, 10-species care database, backup models, 21 tests, care-advice evaluation (RAG vs baseline), REFLECTION.md.
+- Not done: identification evaluation on photos (script ready, photos not collected), database growth to 30 species and URL verification, plant collection, stretch goals (problem analysis, reminders). Reasons are in REFLECTION.md.
+- Worked alone the whole time.
+
 ### Checkpoint (Mon 16 Nov), done
 - [x] Upload a photo → species identified (Gemini; PlantNet if key) → AI care advice on a basic page
 - [x] Care database with 10 common species
@@ -60,7 +65,7 @@ photo ──► identify (PlantNet → fallback Gemini vision) ──► species
 ## Team
 - Member 1 (frontend/UX, collection, care database, photo set, rating): *to be assigned when the group is complete*
 - Member 2 (backend, APIs, RAG, evaluation): Aruzhan
-- Note: currently working alone; instructors informed, partner joining this week.
+- Note: in the end I worked alone, so I did both roles.
 
 ## Risks
 - Free Gemini quota runs out → baseline fallback, short focused sessions, cache results in evaluation.

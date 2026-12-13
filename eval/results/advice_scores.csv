@@ -1,0 +1,101 @@
+species,method,accuracy,relevance,usefulness,invented_facts,comment,advice
+Monstera deliciosa,baseline-lookup,5,2,3,False,The care advice is factually accurate but fails to address the user's specific hazardous placement and overwatering habits.,"Summary: Care sheet for Monstera deliciosa.
+Watering: Water thoroughly when the top 3-5 cm of soil is dry, then let excess drain. Water less in winter.
+Light: Bright, indirect light. Tolerates medium light but grows slowly and makes fewer leaf splits. Avoid strong afternoon sun, which scorches leaves.
+Tips: Average to high humidity. Best at 18-27 °C; keep above 13 °C and away from cold draughts.; Free-draining, chunky potting mix. Feed monthly in spring and summer.; Yellow lower leaves usually mean overwatering; brown crispy edges suggest dry air or underwatering; no leaf splits suggest too little light.
+Warnings: Toxic to cats and dogs if chewed (calcium oxalate)."
+Monstera deliciosa,rag-llm,5,5,5,False,The advice is fully accurate based on trusted facts and directly addresses the user's setup.,"Summary: Hello! I'm Florant, your friendly plant-care assistant. Here is some tailored advice for your Monstera deliciosa based on your current setup.
+Watering: You are currently watering every 3 days, but the care facts state you should water thoroughly only when the top 3-5 cm of soil is dry, then let excess drain, and water less in winter.
+Light: Your plant stands right next to a south-facing window and gets strong afternoon sun, but the care facts state you should avoid strong afternoon sun, which scorches leaves, and that it needs bright, indirect light (though it tolerates medium light, it grows slowly and makes fewer leaf splits).
+Tips: Use a free-draining, chunky potting mix.; Feed monthly in spring and summer.; Maintain an average to high humidity and a temperature best at 18-27 °C, keeping it above 13 °C and away from cold draughts.
+Warnings: Toxic to cats and dogs if chewed (calcium oxalate)."
+Epipremnum aureum,baseline-lookup,5,2,2,False,"The advice is factually correct based on the trusted facts, but it fails to specifically address the user's dark north-facing window and cat beyond a generic warning.","Summary: Care sheet for Epipremnum aureum.
+Watering: Water when the top 2-3 cm of soil is dry. Tolerates occasional drying out better than constant wet soil.
+Light: Low to bright indirect light. Variegated forms keep their pattern better in brighter light.
+Tips: Average room humidity is fine. Best at 15-29 °C.; Any well-drained potting mix. Feed every 4-6 weeks in the growing season.; Yellow leaves often mean overwatering; limp, wilting leaves mean the plant is very dry; long bare stems mean too little light.
+Warnings: Toxic to cats and dogs if chewed (calcium oxalate)."
+Epipremnum aureum,rag-llm,5,5,5,False,"The advice is fully accurate, addresses the user's specific room lighting and cat safely, and provides clear beginner guidance.","Summary: Hello! I'm Florant, your friendly plant-care assistant. Here is how to care for your Epipremnum aureum (Pothos, Golden pothos)!
+Watering: Water when the top 2-3 cm of soil is dry. It tolerates occasional drying out better than constant wet soil.
+Light: Your north-facing room is quite dark, but Pothos can handle low light. However, note that variegated forms keep their pattern better in brighter light.
+Tips: Use any well-drained potting mix.; Feed every 4-6 weeks in the growing season.; Average room humidity is fine, and it does best at 15-29 °C.; Watch out for yellow leaves which often mean overwatering, limp or wilting leaves which mean it is very dry, and long bare stems which mean too little light.
+Warnings: Warning: This plant is toxic to cats and dogs if chewed (calcium oxalate)."
+Dracaena trifasciata,baseline-lookup,5,2,3,False,"The advice is factually accurate based on the trusted facts, but it fails to address the user's specific watering habit of twice a week, which will cause root rot.","Summary: Care sheet for Dracaena trifasciata.
+Watering: Let the soil dry out completely between waterings. In winter water only every 1-2 months.
+Light: Very adaptable: from low light to bright light, including some direct sun.
+Tips: Dry air is fine. Keep above 10 °C.; Cactus or gritty, fast-draining mix. Feed lightly 2-3 times in summer.; Soft, mushy, yellow leaves at the base mean root rot from overwatering — the most common cause of death.
+Warnings: Mildly toxic to cats and dogs if eaten."
+Dracaena trifasciata,rag-llm,5,5,5,False,"The advice is fully accurate, directly addresses the user's watering and light situation, and provides clear, actionable steps for a beginner.","Summary: Hello! I'm Florant, your friendly plant-care assistant. Here is some beginner-friendly advice for your Dracaena trifasciata (Snake plant, Mother-in-law's tongue).
+Watering: Since you currently water it twice a week, you should change this because you need to let the soil dry out completely between waterings, and in winter you only need to water every 1-2 months.
+Light: Your east-facing window with morning sun is great, as this plant is very adaptable and can handle everything from low light to bright light, including some direct sun.
+Tips: Use a cactus or gritty, fast-draining mix for the soil.; Feed the plant lightly 2-3 times in summer.; Dry air is completely fine for this plant.; Keep the temperature above 10 °C.
+Warnings: It is mildly toxic to cats and dogs if eaten, and watch out for soft, mushy, yellow leaves at the base which mean root rot from overwatering—the most common cause of death."
+Zamioculcas zamiifolia,baseline-lookup,5,3,4,False,The advice is factually accurate but fails to explicitly address the user's travel schedule or windowless office.,"Summary: Care sheet for Zamioculcas zamiifolia.
+Watering: Stores water in thick rhizomes: let the soil dry out completely before watering, roughly every 2-3 weeks.
+Light: Low to bright indirect light. Avoid harsh direct sun.
+Tips: Average room humidity. Best at 15-26 °C.; Well-drained potting mix. Feed a few times in spring and summer.; Yellowing leaves and soft stems usually mean overwatering.
+Warnings: Toxic to cats and dogs if eaten."
+Zamioculcas zamiifolia,rag-llm,5,5,5,False,The advice accurately reflects the trusted facts and addresses the user's specific office and travel situation well.,"Summary: Hello! As Florant, your friendly plant-care assistant, I am happy to help you care for your ZZ plant (Zamioculcas zamiifolia) based strictly on our care facts.
+Watering: Since you travel a lot and are often away for two weeks, your schedule fits the watering fact well, as it stores water in thick rhizomes and needs to have the soil dry out completely before watering, roughly every 2-3 weeks.
+Light: For your office with no window and only lamps, the care facts state it needs low to bright indirect light and to avoid harsh direct sun.
+Tips: Use a well-drained potting mix.; Feed a few times in spring and summer.
+Warnings: Toxic to cats and dogs if eaten. Yellowing leaves and soft stems usually mean overwatering."
+Spathiphyllum wallisii,baseline-lookup,5,2,2,False,The advice is accurate to the facts but fails to tailor the recommendations to the user's specific problems.,"Summary: Care sheet for Spathiphyllum wallisii.
+Watering: Keep the soil lightly moist but not soggy. The plant droops visibly when thirsty and recovers quickly after watering.
+Light: Low to medium indirect light. Direct sun burns the leaves. More light gives more flowers.
+Tips: Likes higher humidity. Best at 18-27 °C, away from cold draughts.; Moisture-retentive but well-drained mix. Feed monthly in spring and summer.; Brown leaf tips come from dry air, irregular watering or salts in tap water; no flowers means too little light.
+Warnings: Toxic to cats and dogs if chewed (calcium oxalate)."
+Spathiphyllum wallisii,rag-llm,5,5,5,False,"The advice is fully accurate based on the trusted facts, addresses all user symptoms, and gives clear instructions for a beginner.","Summary: Hello! As Florant, your friendly plant-care assistant, I can help you figure out why your Peace lily is drooping, has brown tips, and isn't flowering.
+Watering: Your plant droops visibly when thirsty and recovers quickly after watering, so make sure to keep the soil lightly moist but not soggy.
+Light: Your plant has never flowered because it needs more light, as more light gives more flowers. Place it in low to medium indirect light, but remember that direct sun burns the leaves.
+Tips: Your brown leaf tips come from dry air, irregular watering, or salts in tap water.; Since the air in your flat is dry because of central heating, keep in mind that your plant likes higher humidity.; Keep your plant best at 18-27 °C, away from cold draughts.; Feed your plant monthly in spring and summer using a moisture-retentive but well-drained mix.
+Warnings: It is toxic to cats and dogs if chewed (calcium oxalate)."
+Chlorophytum comosum,baseline-lookup,5,2,3,False,The advice is factually accurate but fails to address the user's specific tap water use and leaf tip symptoms.,"Summary: Care sheet for Chlorophytum comosum.
+Watering: Keep the soil evenly moist in spring and summer; let the top few cm dry in winter.
+Light: Bright, indirect light. Tolerates medium light.
+Tips: Average humidity. Best at 13-27 °C.; General potting mix. Feed monthly in the growing season.; Brown leaf tips are common and are linked to dry soil, low humidity or fluoride and salts in tap water.
+Warnings: Generally considered non-toxic to cats and dogs."
+Chlorophytum comosum,rag-llm,5,5,5,False,The advice accurately reflects all trusted facts and directly addresses the user's situation and symptoms.,"Summary: Hello! As your friendly plant-care assistant Florant, I am happy to help you care for your Chlorophytum comosum, commonly known as a Spider plant or Airplane plant.
+Watering: Keep the soil evenly moist in spring and summer, and let the top few cm dry in winter. Since you mentioned using tap water, please note that fluoride and salts in tap water can cause brown leaf tips.
+Light: Your bright windowsill that avoids direct sun is great, as they thrive in bright, indirect light and also tolerate medium light.
+Tips: Feed monthly in the growing season using a general potting mix.; Keep the temperature best at 13-27 °C with average humidity.; Brown leaf tips are also linked to dry soil or low humidity.; Remember that I can only share the facts provided in my sources!
+Warnings: Generally considered non-toxic to cats and dogs."
+Ficus lyrata,baseline-lookup,5,2,2,False,"The advice is accurate and factual, but fails to address the user's specific problem of dropping leaves after moving near the balcony door.","Summary: Care sheet for Ficus lyrata.
+Watering: Water when the top 3-5 cm of soil is dry; water less in winter.
+Light: Bright light with some gentle direct sun. Rotate the pot so it grows evenly.
+Tips: Average to high humidity. Best at 16-24 °C. Dislikes draughts and being moved.; Well-drained potting mix. Feed monthly in spring and summer.; Dropping leaves after a move or draught is common; brown spots in the middle of leaves often mean overwatering.
+Warnings: Toxic to cats and dogs if eaten (irritating sap)."
+Ficus lyrata,rag-llm,5,5,5,False,"The advice is accurate, highly relevant to the user's situation, and provides clear, actionable steps for a beginner.","Summary: Hello! I'm Florant, your plant-care assistant. Moving your Fiddle-leaf fig to a new room near the balcony door is likely why it started dropping leaves, as dropping leaves after a move or draught is common.
+Watering: Water when the top 3-5 cm of soil is dry, and remember to water less in winter.
+Light: Provide bright light with some gentle direct sun, and rotate the pot so it grows evenly. Since it dislikes draughts and being moved, be aware that placing it near a balcony door might expose it to unwanted draughts.
+Tips: Use a well-drained potting mix.; Feed monthly in spring and summer.
+Warnings: Toxic to cats and dogs if eaten (irritating sap)."
+Aloe vera,baseline-lookup,5,2,3,False,"The advice is factually accurate based on the trusted facts, but it fails to address the user's specific problem of having the plant in the middle of the room.","Summary: Care sheet for Aloe vera.
+Watering: Water deeply, then let the soil dry out completely. Water very little in winter.
+Light: Bright light with several hours of direct sun, for example a sunny window.
+Tips: Dry air is fine. Keep above 10 °C.; Cactus and succulent mix in a pot with drainage holes. Feed lightly in summer.; Soft, brown or mushy leaves mean overwatering; thin, pale, stretched growth means too little light.
+Warnings: Toxic to cats and dogs if eaten."
+Aloe vera,rag-llm,5,5,5,False,"The advice is fully accurate, directly addresses the user's situation, and provides clear instructions.","Summary: Hello! I am Florant, your friendly plant-care assistant. Here is some helpful advice for your Aloe vera.
+Watering: Water your Aloe vera deeply, then let the soil dry out completely. Remember to water very little in winter.
+Light: Your Aloe vera needs bright light with several hours of direct sun, for example a sunny window. Since it is currently in the middle of the room far from the window, this explains why it grows thin, pale, stretched, and leans to one side; you should move it to a sunny spot.
+Tips: Use a cactus and succulent mix in a pot with drainage holes.; Feed your plant lightly in summer.; Dry air is fine for your plant.; Keep your plant above 10 °C.
+Warnings: Warning: Aloe vera is toxic to cats and dogs if eaten."
+Ficus elastica,baseline-lookup,5,2,3,False,The advice is accurate to the facts but fails to directly address the user's daily overwatering habit or dusty leaves.,"Summary: Care sheet for Ficus elastica.
+Watering: Water when the top 3-5 cm of soil is dry. Reduce watering in winter.
+Light: Bright, indirect light; tolerates some direct morning sun.
+Tips: Average humidity. Best at 16-27 °C.; Well-drained potting mix. Feed monthly in spring and summer. Wipe dust off the leaves.; Yellow, dropping lower leaves usually mean overwatering; leggy growth means too little light.
+Warnings: Toxic to cats and dogs if eaten (irritating sap)."
+Ficus elastica,rag-llm,5,5,5,False,"The advice is fully accurate, directly addresses the user's situation, and provides clear actionable steps.","Summary: Hello! As your friendly plant-care assistant Florant, I am here to help you care for your Ficus elastica (Rubber plant, Rubber fig) based on your situation.
+Watering: Since you are watering it a little every day, please note that yellow, dropping lower leaves usually mean overwatering. Instead, you should water when the top 3-5 cm of soil is dry, and reduce watering in winter.
+Light: Give your plant bright, indirect light, as it also tolerates some direct morning sun. Please keep in mind that leggy growth means too little light, though I do not have specific details on your exact window.
+Tips: Wipe dust off the leaves, since your leaves are dusty.; Use a well-drained potting mix.; Feed monthly in spring and summer.; Keep the best temperature at 16-27 °C with average humidity.
+Warnings: Toxic to cats and dogs if eaten (irritating sap)."
+Philodendron hederaceum,baseline-lookup,5,2,3,False,"The advice is accurate based on trusted facts, but fails to directly address the user's specific symptom of low light.","Summary: Care sheet for Philodendron hederaceum.
+Watering: Water when the top 2-3 cm of soil is dry.
+Light: Medium to bright indirect light. Tolerates lower light.
+Tips: Average to high humidity. Best at 18-27 °C.; Well-drained potting mix. Feed monthly in spring and summer.; Yellow leaves often mean overwatering; small leaves with long gaps between them mean too little light.
+Warnings: Toxic to cats and dogs if chewed (calcium oxalate)."
+Philodendron hederaceum,rag-llm,5,5,4,False,"The advice accurately diagnoses the issue using the trusted facts and addresses the user's situation directly, though it could explicitly tell them to move the plant closer to the window.","Summary: Hello! As Florant, your friendly plant-care assistant, I am here to help you care for your Heartleaf philodendron so it can thrive.
+Watering: Water your Philodendron hederaceum when the top 2-3 cm of soil is dry.
+Light: Since your plant hangs in a corner far from the window and has small leaves with long gaps between them, this means it is getting too little light. It needs medium to bright indirect light, though it does tolerate lower light.
+Tips: Use a well-drained potting mix.; Feed monthly in spring and summer.
+Warnings: It is toxic to cats and dogs if chewed (calcium oxalate)."
